@@ -9,7 +9,7 @@ keygen, contournement d'anti-triche, forge de signatures et enquête finale.
 
 ## 🕹️ Jouer
 
-- **En ligne** : activer GitHub Pages sur la branche `main` (dossier racine), puis ouvrir `https://vbenji23.github.io/mode-triche-ctf/`
+- **En ligne** : activer GitHub Pages sur la branche `main` (dossier racine), puis ouvrir https://vbenji23.github.io/mode-triche-ctf/
 - **En local** : ouvrir `index.html` dans un navigateur (aucune installation, aucun serveur nécessaire)
 
 ## 🗺️ Les zones

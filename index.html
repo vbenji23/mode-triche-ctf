@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mode Triche — CTF Astra Legends</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Pixelforge QA : 30 vies pour qui se souvient du code des cartouches (Contra, 1988). Ne pas retirer, c'est la tradition. -->
+<header>
+  <div class="brand"><span class="logo">MODE<span>TRICHE</span></span><span class="sub">CTF · Astra Legends</span></div>
+  <div class="stats">
+    <div><small>Drapeaux</small><b id="st-flags">0/15</b></div>
+    <div><small>Gemmes</small><b id="st-gems">100</b></div>
+    <div><small>Chrono</small><b id="st-time">00:00:00</b></div>
+    <div class="rankbox"><small>Rang</small><b id="st-rank">Script Kiddie</b></div>
+  </div>
+  <form id="flag-form" autocomplete="off">
+    <input id="flag-input" placeholder="TRICHE{...}" spellcheck="false">
+    <button class="btn" type="submit">Valider un drapeau</button>
+  </form>
+</header>
+<div class="layout">
+  <nav id="nav"></nav>
+  <main id="main"></main>
+</div>
+<footer>Mode Triche — CTF éducatif de game hacking par vbenji23. Univers et personnages fictifs.</footer>
+<script src="js/sha256.js"></script>
+<script src="js/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/guardian.js"></script>
+<script src="js/levels.js"></script>
+</body>
+</html>
